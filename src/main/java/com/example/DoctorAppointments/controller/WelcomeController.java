@@ -10,7 +10,7 @@ public class WelcomeController {
 
     @GetMapping("/hello")
     public ResponseEntity<Void> hello() {
-        System.out.println("Helloooo");
+        System.out.println("Helloooooo");
         return ResponseEntity.ok().build();
     }
 }
